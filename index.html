@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የአባላት ምዝገባ እና ሚዲያ ገጽ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>የአባላት መድረክ</h1>
+    <p>ምዝገባ፣ ፎቶ እና ቪዲዮ ማጋሪያ</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>አባል ይመዝገቡ</h2>
+      <form id="registerForm">
+        <input type="text" id="fullName" placeholder="ሙሉ ስም" required />
+        <input type="email" id="email" placeholder="ኢሜል ወይም ስልክ" required />
+        <input type="password" id="password" placeholder="የይለፍ ቃል" required />
+        <button type="submit">ተመዝገብ</button>
+      </form>
+      <p id="regMessage" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>ፎቶ / ቪዲዮ ይጫኑ</h2>
+      <input type="text" id="mediaCaption" placeholder="ስለ ፎቶው ወይም ቪዲዮው አጭር መግለጫ..." />
+      <input type="file" id="mediaInput" accept="image/*,video/*" />
+      <button id="uploadBtn" type="button">አጋራ</button>
+    </section>
+
+    <section class="gallery-section">
+      <h2>የአባላት ፎቶዎች እና ቪዲዮዎች</h2>
+      <div id="gallery" class="gallery"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
